@@ -33,7 +33,7 @@
         <li><a href="#built-with">Built With</a></li>
       </ul>
     </li>
-    <li><a href="#public-instance">Public Instance</a></li>
+  
     <li>
       <a href="#getting-started">Getting Started</a>
       <ul>
