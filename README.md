@@ -18,14 +18,7 @@
     Multiple providers • No P2P • Customizable quality settings
     <br />
     <br />
-    <a href="https://nuviostreams.hayd.uk"><strong>Try Public Instance »</strong></a>
-    <br />
-    <br />
-    <a href="https://nuviostreams.hayd.uk">View Demo</a>
-    ·
-    <a href="https://github.com/tapframe/NuvioStreamsAddon/issues/new?labels=bug&template=bug-report.md">Report Bug</a>
-    ·
-    <a href="https://github.com/tapframe/NuvioStreamsAddon/issues/new?labels=enhancement&template=feature-request.md">Request Feature</a>
+   
   </p>
 </div>
 
@@ -60,7 +53,9 @@
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
-
+NOTE-----------
+when deploying on vercel set environment verbal  TMDB_API_KEY to your api key.
+----------------------------
 MultiStreams is a powerful Stremio addon that provides direct HTTP streaming links for movies and TV shows from multiple online providers. Unlike torrent-based solutions, this addon focuses on delivering reliable, direct streams without P2P requirements.
 
 **Perfect for users who:**
@@ -93,7 +88,7 @@ MultiStreams is a powerful Stremio addon that provides direct HTTP streaming lin
 <!-- PUBLIC INSTANCE -->
 ## Public Instance
 
-**🌍 Current Public Instance:** [https://nuviostreams.hayd.uk](https://nuviostreams.hayd.uk)
+
 
 * 💡 For the most reliable experience, consider self-hosting your own instance
 
