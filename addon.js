@@ -2685,7 +2685,30 @@ builder.defineStreamHandler(async (args) => {
             '4KHDHub': ENABLE_4KHDHUB_PROVIDER && shouldFetch('4khdhub') ? applyAllStreamFilters(providerResults[9], '4KHDHub', minQualitiesPreferences['4khdhub'], excludeCodecsPreferences['4khdhub']) : [],
             'HDHub4u': ENABLE_HDHUB4U_PROVIDER && shouldFetch('hdhub4u') ? applyAllStreamFilters(providerResults[10], 'HDHub4u', minQualitiesPreferences.hdhub4u, excludeCodecsPreferences.hdhub4u) : [],
             'Vixsrc': ENABLE_VIXSRC_PROVIDER && shouldFetch('vixsrc') ? applyAllStreamFilters(providerResults[11], 'Vixsrc', minQualitiesPreferences.vixsrc, excludeCodecsPreferences.vixsrc) : [],
-            'MovieBox': ENABLE_MOVIEBOX_PROVIDER && shouldFetch('moviebox') ? applyAllStreamFilters(providerResults[12], 'MovieBox', minQualitiesPreferences.moviebox, excludeCodecsPreferences.moviebox) : []
+            'MovieBox': ENABLE_MOVIEBOX_PROVIDER && shouldFetch('moviebox') ? applyAllStreamFilters(providerResults[12], 'MovieBox', minQualitiesPreferences.moviebox, excludeCodecsPreferences.moviebox) : [],
+            'VegaMovies': ENABLE_VEGAMOVIES_PROVIDER && shouldFetch('vegamovies') ? applyAllStreamFilters(providerResults[13] || [], 'VegaMovies', minQualitiesPreferences['vegamovies'], excludeCodecsPreferences['vegamovies']) : [],
+            'Castle': ENABLE_CASTLE_PROVIDER && shouldFetch('castle') ? applyAllStreamFilters(providerResults[14] || [], 'Castle', minQualitiesPreferences['castle'], excludeCodecsPreferences['castle']) : [],
+            'Redflix': ENABLE_REDFLIX_PROVIDER && shouldFetch('redflix') ? applyAllStreamFilters(providerResults[15] || [], 'Redflix', minQualitiesPreferences['redflix'], excludeCodecsPreferences['redflix']) : [],
+            'Kurage': ENABLE_KURAGE_PROVIDER && shouldFetch('kurage') ? applyAllStreamFilters(providerResults[16] || [], 'Kurage', minQualitiesPreferences['kurage'], excludeCodecsPreferences['kurage']) : [],
+            'AniZone': ENABLE_ANIZONE_PROVIDER && shouldFetch('anizone') ? applyAllStreamFilters(providerResults[17] || [], 'AniZone', minQualitiesPreferences['anizone'], excludeCodecsPreferences['anizone']) : [],
+            'DesiFlix': ENABLE_DESIFLIX_PROVIDER && shouldFetch('desiflix') ? applyAllStreamFilters(providerResults[18] || [], 'DesiFlix', minQualitiesPreferences['desiflix'], excludeCodecsPreferences['desiflix']) : [],
+            'Dahmermovies': ENABLE_DAHMERMOVIES_PROVIDER && shouldFetch('dahmermovies') ? applyAllStreamFilters(providerResults[19] || [], 'Dahmermovies', minQualitiesPreferences['dahmermovies'], excludeCodecsPreferences['dahmermovies']) : [],
+            'Dahmermovies TV': ENABLE_DAHMERMOVIES_TV_PROVIDER && shouldFetch('dahmermovies-tv') ? applyAllStreamFilters(providerResults[20] || [], 'Dahmermovies TV', minQualitiesPreferences['dahmermovies-tv'], excludeCodecsPreferences['dahmermovies-tv']) : [],
+            'Movix': ENABLE_MOVIX_PROVIDER && shouldFetch('movix') ? applyAllStreamFilters(providerResults[21] || [], 'Movix', minQualitiesPreferences['movix'], excludeCodecsPreferences['movix']) : [],
+            'PlayIMDb': ENABLE_PLAYIMDB_PROVIDER && shouldFetch('playimdb') ? applyAllStreamFilters(providerResults[22] || [], 'PlayIMDb', minQualitiesPreferences['playimdb'], excludeCodecsPreferences['playimdb']) : [],
+            'TopCartoons': ENABLE_TOPCARTOONS_PROVIDER && shouldFetch('topcartoons') ? applyAllStreamFilters(providerResults[23] || [], 'TopCartoons', minQualitiesPreferences['topcartoons'], excludeCodecsPreferences['topcartoons']) : [],
+            'Torrentio': ENABLE_TORRENTIO_PROVIDER && shouldFetch('torrentio') ? applyAllStreamFilters(providerResults[24] || [], 'Torrentio', minQualitiesPreferences['torrentio'], excludeCodecsPreferences['torrentio']) : [],
+            'VidRock': ENABLE_VIDROCK_PROVIDER && shouldFetch('vidrock') ? applyAllStreamFilters(providerResults[25] || [], 'VidRock', minQualitiesPreferences['vidrock'], excludeCodecsPreferences['vidrock']) : [],
+            'Reanime': ENABLE_REANIME_PROVIDER && shouldFetch('reanime') ? applyAllStreamFilters(providerResults[26] || [], 'Reanime', minQualitiesPreferences['reanime'], excludeCodecsPreferences['reanime']) : [],
+            'AnimeWorld': ENABLE_ANIMEWORLD_PROVIDER && shouldFetch('animeworld') ? applyAllStreamFilters(providerResults[27] || [], 'AnimeWorld', minQualitiesPreferences['animeworld'], excludeCodecsPreferences['animeworld']) : [],
+            'AnimeSalt': ENABLE_ANIMESALT_PROVIDER && shouldFetch('animesalt') ? applyAllStreamFilters(providerResults[28] || [], 'AnimeSalt', minQualitiesPreferences['animesalt'], excludeCodecsPreferences['animesalt']) : [],
+            'AniZen': ENABLE_ANIZEN_PROVIDER && shouldFetch('anizen') ? applyAllStreamFilters(providerResults[29] || [], 'AniZen', minQualitiesPreferences['anizen'], excludeCodecsPreferences['anizen']) : [],
+            'NetMirror': ENABLE_NETMIRROR_PROVIDER && shouldFetch('netmirror') ? applyAllStreamFilters(providerResults[30] || [], 'NetMirror', minQualitiesPreferences['netmirror'], excludeCodecsPreferences['netmirror']) : [],
+            'AniKage': ENABLE_ANIKAGE_PROVIDER && shouldFetch('anikage') ? applyAllStreamFilters(providerResults[31] || [], 'AniKage', minQualitiesPreferences['anikage'], excludeCodecsPreferences['anikage']) : [],
+            'MultiMovies': ENABLE_MULTIMOVIES_PROVIDER && shouldFetch('multimovies') ? applyAllStreamFilters(providerResults[32] || [], 'MultiMovies', minQualitiesPreferences['multimovies'], excludeCodecsPreferences['multimovies']) : [],
+            'ToonStream': ENABLE_TOONSTREAM_PROVIDER && shouldFetch('toonstream') ? applyAllStreamFilters(providerResults[33] || [], 'ToonStream', minQualitiesPreferences['toonstream'], excludeCodecsPreferences['toonstream']) : [],
+            'PureToons': ENABLE_PURETOONS_PROVIDER && shouldFetch('puretoons') ? applyAllStreamFilters(providerResults[34] || [], 'PureToons', minQualitiesPreferences['puretoons'], excludeCodecsPreferences['puretoons']) : [],
+            'Einthusan': ENABLE_EINTHUSAN_PROVIDER && shouldFetch('einthusan') ? applyAllStreamFilters(providerResults[35] || [], 'Einthusan', minQualitiesPreferences['einthusan'], excludeCodecsPreferences['einthusan']) : []
         };
 
         // Sort streams for each provider by quality, then size
@@ -2705,7 +2728,8 @@ builder.defineStreamHandler(async (args) => {
 
         // Combine streams in the preferred provider order
         combinedRawStreams = [];
-        const providerOrder = ['ShowBox', 'MovieBox', 'UHDMovies', '4KHDHub', 'HDHub4u', 'MoviesMod', 'TopMovies', 'MoviesDrive', 'Soaper TV', 'VidZee', 'MP4Hydra', 'VidSrc', 'Vixsrc'];
+        const providerOrder = ['ShowBox', 'MovieBox', 'UHDMovies', '4KHDHub', 'HDHub4u', 'MoviesMod', 'TopMovies', 'MoviesDrive', 'Soaper TV', 'VidZee', 'MP4Hydra', 'VidSrc', 'Vixsrc',
+            'VegaMovies', 'Castle', 'Redflix', 'Kurage', 'AniZone', 'DesiFlix', 'Dahmermovies', 'Dahmermovies TV', 'Movix', 'PlayIMDb', 'TopCartoons', 'Torrentio', 'VidRock', 'Reanime', 'AnimeWorld', 'AnimeSalt', 'AniZen', 'NetMirror', 'AniKage', 'MultiMovies', 'ToonStream', 'PureToons', 'Einthusan'];
         providerOrder.forEach(providerKey => {
             if (streamsByProvider[providerKey] && streamsByProvider[providerKey].length > 0) {
                 combinedRawStreams.push(...streamsByProvider[providerKey]);
