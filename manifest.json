@@ -3,7 +3,7 @@
   "version": "0.5.17",
   "name": "MultiStreams",
   "description": "Stremio addon for high-quality streaming links.",
-  "logo": "https://raw.githubusercontent.com/tapframe/NuvioStreaming/refs/heads/appstore/assets/titlelogo.png",
+  "logo": "https://raw.githubusercontent.com/rdev83939-lgtm/multistreams/refs/heads/main/views/logo.jpeg",
   "resources": [
     "stream"
   ],
